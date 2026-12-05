@@ -1,0 +1,1 @@
+{"api_endpoint": "https://onekeyhq.myshopify.com/api/ucp/mcp", "cart_create_limit": 250, "company_name": "OneKey", "brand_color": "#00B41D", "default_locale": "en", "locales": ["en"], "safety": {"allow_guest_checkout": true}, "checkout_session_max_age": 604800}
